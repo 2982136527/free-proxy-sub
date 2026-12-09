@@ -8,312 +8,338 @@ external-controller: 127.0.0.1:9090
 proxies:
 - name: 🌍 Node-01
   type: vless
-  server: 172.64.68.152
-  port: 8443
-  uuid: 9dca0400-cb85-4328-88f3-6e765c9a2e82
+  server: 172.67.147.73
+  port: 8880
+  uuid: 1113b881-179c-411c-b29b-53dae8faaf0a
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.US.CMLiussss.net
+- name: 🌍 Node-02
+  type: vless
+  server: 104.21.51.163
+  port: 443
+  uuid: 1aa96574-c28b-4ee9-855d-ebdbbf1f7e90
+  network: ws
+  ws-opts:
+    path: /ED3ZQPu7lqyeDGD58KabZ
+    headers:
+      Host: 1-M13.0DcB525d-9Bf8-452c-A465-5546541729d1.KdNs.Fr
+  tls: true
+  servername: 1-M13.0DcB525d-9Bf8-452c-A465-5546541729d1.KdNs.Fr
+  client-fingerprint: chrome
+- name: 🌍 Node-03
+  type: vless
+  server: 104.16.150.7
+  port: 2083
+  uuid: 77777777-8a3e-6666-b6d1-a9c5f0e8b3a2
+  network: ws
+  ws-opts:
+    path: /
+  tls: true
+  servername: faxf32gkfzoxqv.fx6hsv0.ccwu.cc
+  client-fingerprint: chrome
+- name: 🌍 Node-04
+  type: vless
+  server: 172.64.53.74
+  port: 2096
+  udp: true
+  uuid: 77777777-8a3e-6666-b6d1-a9c5f0e8b3a2
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: iiiiiii-d4h.pages.dev
-- name: 🌍 Node-02
+      Host: faxf32gkfzoxqv.fx6hsv0.ccwu.cc
+  tls: true
+  servername: faxf32gkfzoxqv.fx6hsv0.ccwu.cc
+  client-fingerprint: chrome
+- name: 🌍 Node-05
   type: vless
-  server: 172.67.121.27
-  port: 8080
-  uuid: 9e67f15c-178f-494c-a843-f371e3b3fa5d
+  server: 172.64.150.34
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   network: ws
   ws-opts:
-    path: /?ed=2048
+    path: /?edfp=chrome
     headers:
-      Host: king1980.b91sptsl.workers.dev
-- name: 🌍 Node-03
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: 🌍 Node-06
   type: vless
-  server: 104.19.167.73
+  server: 104.21.61.42
+  port: 443
+  uuid: 5b14b2cf-57e3-4f96-92f2-9695078f06d8
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiSGdhak9tRkZLeDdwcCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=?ed=2560
+    headers:
+      Host: 001.inc-electrocell-001-001.workers.dev
+  tls: true
+  servername: 001.INC-elEcTrocELl-001-001.WoRkERs.dEV
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+- name: 🌍 Node-07
+  type: vless
+  server: 104.17.197.119
   port: 80
-  uuid: 781a8eb4-c4f7-4f99-9dee-e80369dbf1ec
+  uuid: 435bda4c-fe5e-42c9-a3ad-15334943b38a
   network: ws
   ws-opts:
     path: /
     headers:
       Host: us3.rtacg.com
-- name: 🌍 Node-04
-  type: vless
-  server: 104.16.26.37
-  port: 2083
-  uuid: b5441b0d-2147-4898-8a6a-9b2c87f58382
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bitget1.asdasd.click
-- name: 🌍 Node-05
-  type: vless
-  server: 190.93.247.155
-  port: 2053
-  uuid: f1c0ba66-9682-4e0a-950b-c239eacdd4cb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Channel---Telegram---ZED_VPN---ZED_VPN---Telegram---ZED_VPN---ZED_VPN---Telegram---ZED_VPN---ZED_VPN
-  tls: true
-  servername: ads.zed-zoon.tech
-  alpn:
-  - h2
-  client-fingerprint: chrome
-- name: 🌍 Node-06
-  type: vless
-  server: 104.18.30.227
-  port: 443
-  uuid: d9eb0df3-3190-4447-86b6-656fe5ff1119
-  network: ws
-  ws-opts:
-    path: /T...
-    headers:
-      Host: mmdv2.pages.dev
-  tls: true
-  servername: mmdv2.pages.dev
-- name: 🌍 Node-07
-  type: vless
-  server: 172.64.158.78
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  network: ws
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  tls: true
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  client-fingerprint: chrome
 - name: 🌍 Node-08
   type: vless
-  server: 69.84.182.162
-  port: 443
-  uuid: 071435dc-6ab9-4502-8441-ed4a4b609092
-  network: grpc
-  tls: true
-  servername: n1.n1server.org
-  alpn:
-  - h2
-  - http/1.1
+  server: 104.19.44.93
+  port: 80
+  uuid: 435bda4c-fe5e-42c9-a3ad-15334943b38a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: us3.rtacg.com
 - name: 🌍 Node-09
   type: vless
-  server: 172.67.111.60
+  server: 104.19.44.174
   port: 443
-  uuid: e9ff847b-e8ff-4690-bd68-d024c63c381e
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
   network: ws
   ws-opts:
-    path: /vless_ws/smjc/index?ed=8192
-    headers:
-      Host: cdn-ca.sm-node.com
+    path: /
   tls: true
-  servername: r-uHMYL7d2INfl3Pf4.sm-node.com
+  servername: go.iranfree.de5.net
   client-fingerprint: chrome
 - name: 🌍 Node-10
-  type: trojan
-  server: 104.25.245.231
-  port: 443
-  password: NISHIKUITAN222
-  skip-cert-verify: true
+  type: vless
+  server: 104.17.147.19
+  port: 80
+  uuid: 435bda4c-fe5e-42c9-a3ad-15334943b38a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: us3.rtacg.com
 - name: 🌍 Node-11
-  type: trojan
-  server: 45.80.111.194
-  port: 2096
-  password: ttfang
+  type: vless
+  server: 104.17.228.254
+  port: 80
+  uuid: 435bda4c-fe5e-42c9-a3ad-15334943b38a
   network: ws
   ws-opts:
-    path: Telegram🇨🇳
-  sni: ttfang.fange.me
+    path: /
+    headers:
+      Host: us3.rtacg.com
 - name: 🌍 Node-12
-  type: trojan
-  server: 5.175.141.216
-  port: 2096
-  password: ttfang
+  type: vless
+  server: 104.16.242.174
+  port: 443
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
   network: ws
   ws-opts:
-    path: Telegram🇨🇳
-  sni: ttfang.fange.me
+    path: /
+  tls: true
 - name: 🌍 Node-13
-  type: trojan
-  server: 104.19.245.237
-  port: 443
-  password: NISHIKUITAN111
-  skip-cert-verify: true
+  type: vless
+  server: 104.17.51.217
+  port: 80
+  uuid: 435bda4c-fe5e-42c9-a3ad-15334943b38a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: us3.rtacg.com
 - name: 🌍 Node-14
   type: trojan
-  server: 193.227.99.195
-  port: 2096
-  password: slch2024
-  network: ws
-  ws-opts:
-    path: Telegram🇨🇳
-  sni: ocost-dy.wmlefl.cc
-- name: 🌍 Node-15
-  type: trojan
-  server: 199.34.228.87
-  port: 2096
-  password: slch2024
-  network: ws
-  ws-opts:
-    path: Telegram🇨🇳
-  sni: ocost-dy.wmlefl.cc
-- name: 🌍 Node-16
-  type: trojan
-  server: 173.245.49.104
+  server: 104.20.18.213
   port: 443
-  password: blue2024
+  password: auto
+  network: ws
+  ws-opts:
+    path: /b96ef9ae.trojanfree-76s.pages.dev/
+    headers:
+      Host: b96ef9ae.trojanfree-76s.pages.dev
+  sni: b96ef9ae.trojanfree-76s.pages.dev
+- name: 🌍 Node-15
+  type: vless
+  server: 104.21.3.219
+  port: 443
+  udp: true
+  uuid: 8be461cb-a0df-47cf-bc0d-4d9e6a22fa74
+  network: ws
+  ws-opts:
+    path: /pai50288
+    headers:
+      Host: ccs2g.pai50288.uk
+  tls: true
+  servername: ccs2g.pai50288.uk
+  client-fingerprint: chrome
+- name: 🌍 Node-16
+  type: vless
+  server: 104.21.66.221
+  port: 8880
+  uuid: 0bd6aa8d-3bdb-4fa3-893e-75a844e2e409
+  network: ws
+  ws-opts:
+    path: /
+- name: 🌍 Node-17
+  type: vless
+  server: 141.101.123.51
+  port: 443
+  uuid: ee2bb495-2632-445b-b1f8-3c476a50b78b
+  network: ws
+  ws-opts:
+    path: /
+  tls: true
+  servername: dl1-de-cdn.easy-upload.org
+- name: 🌍 Node-18
+  type: vless
+  server: 173.245.49.94
+  port: 443
+  uuid: ee2bb495-2632-445b-b1f8-3c476a50b78b
+  network: ws
+  ws-opts:
+    path: /
+  tls: true
+  servername: dl1-de-cdn.easy-upload.org
+- name: 🌍 Node-19
+  type: vless
+  server: 104.17.32.78
+  port: 80
+  uuid: 435bda4c-fe5e-42c9-a3ad-15334943b38a
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: hb.lii2010.us.kg
-  sni: hb.lii2010.us.kg
-- name: 🌍 Node-17
-  type: trojan
-  server: 104.24.151.117
-  port: 443
-  password: bpb-trojan
-  sni: adagio.us.kg
-- name: 🌍 Node-18
-  type: trojan
-  server: 162.159.27.42
-  port: 443
-  password: bpb-trojan
-  sni: adagio.us.kg
-  skip-cert-verify: true
-- name: 🌍 Node-19
-  type: trojan
-  server: 173.245.58.150
-  port: 443
-  password: bpb-trojan
-  sni: adagio.us.kg
-  skip-cert-verify: true
+      Host: us3.rtacg.com
 - name: 🌍 Node-20
-  type: trojan
-  server: 173.245.58.87
-  port: 443
-  password: bpb-trojan
-  sni: adagio.us.kg
-- name: 🇺🇸 US-01
   type: vless
-  server: 104.24.79.205
+  server: 104.17.186.2
   port: 443
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+  uuid: afc4e46d-9720-4355-93aa-ba7f892c857e
   network: ws
   ws-opts:
-    path: /fp=chromefp=chrome
+    path: /announcement
     headers:
-      Host: snip.edgeoneai.cc.cd
+      Host: nl-ams.xhs152.shop
   tls: true
-  servername: snip.edgeoneai.cc.cd
-- name: 🌍 Node-21
-  type: vless
-  server: 172.66.47.62
-  port: 8443
-  uuid: 2efc923f-93b9-4a09-b2c9-04ca720277bb
-  network: ws
-  ws-opts:
-    path: /Telegram@V2ray_Alpha/?ed=2560
-    headers:
-      Host: DaILy-cONFiGs-chaNnEl.pagES.dEV
-  tls: true
-  servername: DAILy-ConfigS-ChanNEl.pAGes.Dev
-  alpn:
-  - h2
-  - http/1.1
+  servername: nl-ams.xhs152.shop
   client-fingerprint: random
-- name: 🇦🇺 AU-01
-  type: vmess
-  server: 1.0.0.120
-  port: 80
-  uuid: 57e0cb4d-eae5-48ec-8091-149dc2b309e0
-  cipher: auto
-  alterId: 0
-  network: ws
-  ws-opts:
-    path: /s/ff5c0fb.fm.apple.com:30513
-    headers:
-      Host: sg.moss.network
-- name: 🌍 Node-22
+- name: 🌍 Node-21
   type: trojan
-  server: 190.93.244.233
-  port: 443
-  password: bpb-trojan
+  server: 104.19.63.25
+  port: 2083
+  password: r137979f
   network: ws
   ws-opts:
-    path: /tr?ed
+    path: /
+  sni: sheleqaz.emotionreza.workers.dev
+- name: 🌍 Node-22
+  type: vless
+  server: 45.131.210.171
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-02ff765eefac
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02ff765eefac/loc-0
     headers:
-      Host: fcspring.ggff.net
-  sni: fcspring.ggff.net
+      Host: 3izdcxe2u3as.vgzs7ue4ufus.workers.dev
+  tls: true
+  servername: 3izdcxe2u3as.vgzs7ue4ufus.workers.dev
 - name: 🌍 Node-23
   type: vless
-  server: 104.21.22.206
+  server: 104.18.46.118
   port: 443
-  uuid: 66b3cbba-e6ac-485a-8881-976a0492eab9
+  uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: hszme.xax0.x8p.hh.vavava.kdns.fr
+  tls: true
+  servername: hszme.xax0.x8p.hh.vavava.kdns.fr
+- name: 🌍 Node-24
+  type: vless
+  server: 66.33.22.243
+  port: 15653
+  uuid: 3164147d-22bc-4889-9fef-98cd7df03b85
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: eseT...
-  tls: true
-  servername: EsetsEcuRItYLicEnSE.aQMxmQXn.wORKerS.deV
-- name: 🌍 Node-24
-  type: trojan
-  server: 173.245.58.132
-  port: 443
-  password: NISHIKUITAN222
-  skip-cert-verify: true
 - name: 🌍 Node-25
-  type: trojan
-  server: 8.6.112.206
-  port: 443
-  password: humanity
+  type: vless
+  server: 172.66.44.124
+  port: 2096
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
   network: ws
   ws-opts:
-    path: /assignment
+    path: /9BozNyvQ8VdRvsYX?ed=2560
     headers:
-      Host: www.trusteeforward.com
-  sni: www.trusteeforward.com
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
   alpn:
   - http/1.1
+  client-fingerprint: edge
 - name: 🌍 Node-26
   type: vless
-  server: 162.159.26.212
-  port: 443
-  uuid: f521fa2c-835e-43e7-b4dc-a1fd6f2ed1dd
+  server: nameless-disk-194d.485.workers.dev
+  port: 8880
+  udp: true
+  uuid: e7ca2c1c-9b47-4ef0-9d5e-2be26a86ffc1
   network: ws
   ws-opts:
-    path: /ws
+    path: /pyip=ProxyIP.JP.CMLiussss.net
     headers:
-      Host: rAyAn-cOnFiG-tr-1.pAriSa.dPdNs.oRg
-  tls: true
-  servername: rAyAn-cOnFiG-tr-1.pAriSa.dPdNs.oRg
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇺🇸 US-02
-  type: vless
-  server: 104.17.138.66
-  port: 443
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  tls: true
-  servername: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
+      Host: nameless-disk-194d.485.workers.dev
 - name: 🌍 Node-27
   type: vless
-  server: 173.245.59.151
-  port: 443
-  uuid: a13df940-020c-465f-bc89-ee5279b5cd6a
+  server: mainline.proxy.rlwy.net
+  port: 15118
+  uuid: ed755b13-5456-470e-95b0-2dfaeb895d5b
   network: ws
   ws-opts:
-    path: /?ed=2048
+    path: /
+- name: 🇯🇵 JP-01
+  type: vless
+  server: 104.16.10.63
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  ws-opts:
+    path: /tyxyws
     headers:
-      Host: lc.kpcloud.eu.org
+      Host: jp3.yohototo.top
   tls: true
-  servername: lc.kpcloud.eu.org
+  servername: jp3.yohototo.top
+- name: 🌍 Node-28
+  type: vless
+  server: 104.21.95.68
+  port: 443
+  uuid: 60a8c59e-47ca-43e0-893d-9fa112178a32
+  network: ws
+  ws-opts:
+    path: /2MWx7GNDdlaKK2fhtMLay
+    headers:
+      Host: m2-1.taiwan-PArk.CCwu.cC
+  tls: true
+  servername: m2-1.TAiWaN-park.CCwU.cc
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+- name: 🌍 Node-29
+  type: vless
+  server: 104.18.12.229
+  port: 2095
+  uuid: 7890ce31-9a25-4fd4-90e7-80e5823ff510
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: iioo.iioou.workers.dev
+  tls: true
+  servername: 104.18.12.229
 proxy-groups:
 - name: 🇺🇳 精选节点
   type: select
@@ -339,16 +365,16 @@ proxy-groups:
   - 🌍 Node-18
   - 🌍 Node-19
   - 🌍 Node-20
-  - 🇺🇸 US-01
   - 🌍 Node-21
-  - 🇦🇺 AU-01
   - 🌍 Node-22
   - 🌍 Node-23
   - 🌍 Node-24
   - 🌍 Node-25
   - 🌍 Node-26
-  - 🇺🇸 US-02
   - 🌍 Node-27
+  - 🇯🇵 JP-01
+  - 🌍 Node-28
+  - 🌍 Node-29
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -372,16 +398,16 @@ proxy-groups:
   - 🌍 Node-18
   - 🌍 Node-19
   - 🌍 Node-20
-  - 🇺🇸 US-01
   - 🌍 Node-21
-  - 🇦🇺 AU-01
   - 🌍 Node-22
   - 🌍 Node-23
   - 🌍 Node-24
   - 🌍 Node-25
   - 🌍 Node-26
-  - 🇺🇸 US-02
   - 🌍 Node-27
+  - 🇯🇵 JP-01
+  - 🌍 Node-28
+  - 🌍 Node-29
   url: https://www.gstatic.com/generate_204
   interval: 180
 rules:
